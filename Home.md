@@ -42,20 +42,29 @@ For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
 if everything is corrected until here, the network may be this
 
-[[https://github.com/lmigueel/PeNTIOS/images/imageedit_5_2128879729.gif]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_1.png]]
 
-The next image show the logical nodes that we have to threat.
+The next image show the logical nodes that we have to threat, after a rescale of network.
 
-<<imagem>>
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_2_1.png]]
 
-To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node, and a edge. Click in Place and click again on white space to add a node. To add a egde, select Edge and click in a node after in a transition (rectangule). This procedure is show below:
-<<image>>
+To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node, and a edge. Click in Place and click again on white space to add a node. 
+
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_3.png]]
+
+To add a egde, select Arc and click in a node after in a transition (rectangule). The next step is transform the node in logical. To do this double-click in the place joined, replace the name and select the box "logical". This procedure is show below:
+
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_4.png]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_5.png]]
 
 The final network with the logical nodes replacement is showed below:  
 
-<<image>>
+
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_6.png]]
 
 * this strategy is necessary because SBML format file hasn't a flag to import this kind of nodes.  
+
+
  
 ## **References**
 
