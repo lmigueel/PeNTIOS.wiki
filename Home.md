@@ -48,7 +48,10 @@ The next image show the logical nodes that we have to threat.
 
 <<imagem>>
 
-To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. The final network with the logical nodes replacement is showed below:  
+To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node, and a edge. Click in Place and click again on white space to add a node. To add a egde, select Edge and click in a node after in a transition (rectangule). This procedure is show below:
+<<image>>
+
+The final network with the logical nodes replacement is showed below:  
 
 <<image>>
 
