@@ -46,7 +46,7 @@ if everything is corrected until here, the network may be this
 
 The next image show the logical nodes that we have to threat, after a rescale of network.
 
-[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_2_1.png]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_2 _1.png]]
 
 To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node, and a edge. Click in Place and click again on white space to add a node. 
 
