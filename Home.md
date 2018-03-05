@@ -40,10 +40,19 @@ For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
 `open Snoopy > File > Import > Import SBML to Stochastic Petri Net `
 
-if everything is correted until here, the network may be this
+if everything is corrected until here, the network may be this
 
-[[ PeNTIOS/images/imageedit_5_2128879729.gif ]]
+[[images/imageedit_5_2128879729.gif]]
 
+The next image show the logical nodes that we have to threat.
+
+<<imagem>>
+
+To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect ATP and ADP. The final network with the logical nodes replacement is showed below:  
+
+<<image>>
+
+* this strategy is necessary because SBML format file hasn't a flag to import this kind of nodes.  
  
 ## **References**
 
