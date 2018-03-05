@@ -42,7 +42,7 @@ For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
 if everything is correted until here, the network may be this
 
-
+[[ PeNTIOS/images/imageedit_5_2128879729.gif ]]
 
  
 ## **References**
