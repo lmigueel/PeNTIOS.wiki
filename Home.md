@@ -56,11 +56,12 @@ To add a egde, select Arc and click in a node after in a transition (rectangule)
 
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_4.png]]
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_5.png]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_6.png]]
 
 The final network with the logical nodes replacement is showed below:  
 
 
-[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_6.png]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_7.png]]
 
 * this strategy is necessary because SBML format file hasn't a flag to import this kind of nodes.  
 
