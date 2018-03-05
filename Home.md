@@ -42,7 +42,7 @@ For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
 if everything is corrected until here, the network may be this
 
-[[images/imageedit_5_2128879729.gif]]
+[Teste](images/imageedit_5_2128879729.gif)
 
 The next image show the logical nodes that we have to threat.
 
