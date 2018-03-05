@@ -37,6 +37,7 @@ perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt 
 
 ### Import in Snoopy2
 The Snoopy2 manual can be accessed here: [Snoopy2 Manual](http://www-dssz.informatik.tu-cottbus.de/DSSZ/Software/Snoopy#manual)
+
 For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
 `open Snoopy > File > Import > Import SBML to stochastic Petri Net `
