@@ -38,7 +38,7 @@ perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt 
 ### Import in Snoopy2
 For import `output_gly.sbml` in Snoopy2, follow the instructions:
 
-`open Snoopy > File > Import > Import SBML to Stochastic Petri Net `
+`open Snoopy > File > Import > Import SBML to stochastic Petri Net `
 
 if everything is corrected until here, the network may be this
 
@@ -48,7 +48,7 @@ The next image show the logical nodes that we have to threat.
 
 <<imagem>>
 
-To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect ATP and ADP. The final network with the logical nodes replacement is showed below:  
+To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. The final network with the logical nodes replacement is showed below:  
 
 <<image>>
 
