@@ -1,6 +1,6 @@
 # **1. About PeNTIOS**
 
-PeNTIOS (**Pe**Tri **N**et **T**ool for **I**ntegrate **O**mics for **S**accharomyces) is a software capable to integrate transcriptomic data and Petri Net simulation using a new method through gene expression deterministic model for a model organism called _Saccharomyces cerevisiae_. The software is based on Saccharomyces Genome Database (SGD) metabolic pathways conversion to Systems Biology Markup Language (SBML) format for simulation. Please cite: XXXXXXXXXXXXXXXXX.
+PeNTIOS (**Pe**Tri **N**et **T**ool for **I**ntegrating **O**mics for **S**accharomyces) is a software capable to integrate transcriptomic data and Petri Net simulation using a new method through gene expression deterministic model for a model organism called _Saccharomyces cerevisiae_. The software is based on Saccharomyces Genome Database (SGD) metabolic pathways conversion to Systems Biology Markup Language (SBML) format for simulation. Please cite: XXXXXXXXXXXXXXXXX.
 
 # **2. Running PeNTIOS**
 
