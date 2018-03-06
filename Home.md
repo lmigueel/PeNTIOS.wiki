@@ -2,7 +2,7 @@
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/logo2.png]]
 </p>
 <p align="center">
-   Welcome to the **PeNTIOS** wiki!
+   Welcome to the PeNTIOS wiki!
 </p>
 
 To access the Wiki content click on the right panel (Pages).
