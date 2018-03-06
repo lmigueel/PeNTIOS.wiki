@@ -1,5 +1,7 @@
-Welcome to the PeNTIOS wiki!
+<p align="center">
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/logo.png]]
+   Welcome to the PeNTIOS wiki!
+</p>
 
 To access the Wiki content click on the right panel (Pages).
 It contains two parts of the manual:
