@@ -1,5 +1,7 @@
 <p align="center">
-[[https://github.com/lmigueel/PeNTIOS/blob/master/images/logo.png]]
+[[https://github.com/lmigueel/PeNTIOS/blob/master/images/logo2.png]]
+</p>
+<p align="center">
    Welcome to the PeNTIOS wiki!
 </p>
 
