@@ -11,11 +11,11 @@ perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt 
 ```
 * the insertion of double quotes ("") is necessary. 
 
-If you want to show all SGD pathways use:
+If you want to list all SGD pathways use:
 
 `perl PeNTIOS.pl --pathway ALL`
 
-For show a specific word in pathway names, for example glucose, use:
+For list pathway names containing a specific word, for example glucose, use:
 
 `perl PeNTIOS.pl --pathway glucose`
 
@@ -23,11 +23,11 @@ For show a specific word in pathway names, for example glucose, use:
 
 A cofactor is a non-protein chemical that assists with a biological chemical reaction. The cofactors are, in general, ATP, ADP, NADH, NADP, NADP+, NAD+ and NADPH. In the metabolic network, the same cofactor can be reused by the cell, even in the same pathway. There are even studies trying to minimize the imbalance of redox cofactors in the organism.
 
-Petri Net has a great potential to simulate metabolic pathways. It is composed of tokens, which are the moving objects of the simulation, nodes, which are the states, and transitions that may be stochastic (it has a delay function associated with it). An important type of structure is the logical nodes. Changing the value of the token on a logical node causes a change throughout the network for nodes with same name, that is, if a node consumes a token at the beginning of the simulation, all other nodes with the same name also lose a token.
+Petri Net has a great potential to simulate metabolic pathways. It is composed of <u>tokens</u>, which are the moving objects of the simulation, <u>nodes</u>, which are the states, and <u>transitions</u> that may be stochastic (it has a delay function associated with it). An important type of structure is the logical nodes. Changing the value of the token on logical node causes a change throughout the network for nodes with same name, that is, if a node consumes a token at the beginning of the simulation, all other nodes with the same name also lose a token.
 
 The logical nodes well represent the cellular behavior since if the molecule is free in the cell's cytoplasm. Without  logical nodes, the network gets polluted and interferes in the course of the simulation.
 
-In figures below we show how to import PeNTIOS output in Snoopy2 [1] Petri Net simulator and change cofators standard nodes to logical nodes (representing in gray).
+In figures below we show how to import PeNTIOS output in Snoopy2 [1] Petri Net simulator and how to change standard nodes to logical nodes (representing in gray). For residual metabolites, like H2O and H+, we will use logical nodes too.
 
 ### Example of usage
 
@@ -38,7 +38,7 @@ perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt 
 ### Import in Snoopy2
 The Snoopy2 manual can be accessed here: [Snoopy2 Manual](http://www-dssz.informatik.tu-cottbus.de/DSSZ/Software/Snoopy#manual)
 
-For import `output_gly.sbml` in Snoopy2, follow the instructions:
+For import `output_gly.sbml` in Snoopy2 on Windows platform follow the instructions:
 
 `open Snoopy > File > Import > Import SBML to stochastic Petri Net `
 
@@ -50,11 +50,11 @@ The next image show the logical nodes that we have to threat, after a rescale of
 
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_2 _1.png]]
 
-To transform standard nodes in logical nodes we need to split the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node, and a edge. Click in Place and click again on white space to add a node. 
+To transform standard nodes in logical nodes we need to delete the edges and each one receives a node with same name. In this particular example, we split the edges that connect H, ATP and ADP. After that, in Graphelements painel, we need to add a Place, representing the node.
 
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_3.png]]
 
-To add a egde, select Arc and click in a node after in a transition (rectangule). The next step is transform the node in logical. To do this double-click in the place joined, replace the name and select the box "logical". This procedure is show below:
+To add a egde, select Arc and click in a node after in a transition (rectangle). The next step is transform the node in logical. To do this, double-click in the Place joined, replace the name and select the box "logical". This procedure is show below:
 
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_4.png]]
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/gly_5.png]]
