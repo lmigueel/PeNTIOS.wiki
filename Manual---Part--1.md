@@ -8,7 +8,7 @@ PeNTIOS is developed in Perl. For running PeNTIOS is need a Linux version instal
 
 ```
 perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt --output_file output_gly --auxiliar_reactions NO
-`
+```
 * the insertion of double quotes ("") is necessary.
 
 The option `--auxiliar_reactions` has a default value NO. You have to pass a file containing a extra reaction as an argument. An example file is describe below, which contain the gene, a reaction and the gene expression value, separated by TAB.
