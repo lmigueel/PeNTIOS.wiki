@@ -36,6 +36,7 @@ In figures below we show how to import PeNTIOS output in Snoopy2 [1] Petri Net s
 ```
 perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt --output_file output_gly
 ```
+* the file `expression_gly.txt` can be accessed in the repository `PeNTIOS/gly/` 
 
 ### Import in Snoopy2
 The Snoopy2 manual can be accessed here: [Snoopy2 Manual](http://www-dssz.informatik.tu-cottbus.de/DSSZ/Software/Snoopy#manual)
