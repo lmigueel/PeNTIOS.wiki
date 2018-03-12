@@ -11,12 +11,7 @@ perl PeNTIOS.pl --PathwayName "glycolysis" --expression_file expression_tpm.txt 
 ```
 * the insertion of double quotes ("") is necessary.
 
-The option `--auxiliar_reactions` has a default value NO. You have to pass a file containing a extra reaction as an argument. An example file is describe below, which contain the gene, a reaction and the gene expression value, separated by TAB.
-
-`
-GPD1    dihydroxy-acetone-phosphate + NADH -> NAD + glycerol-3-phosphate        573.7696
-RHR2    glycerol-3-phospate + H2O -> glycerol + phosphate        747.72408  
-`
+The option `--auxiliar_reactions` has a default value NO. You have to pass a file containing a extra reaction as an argument. An example file in `PeNTIOS/example_article/new_reactions.txt`, which contain the gene, a reaction and the gene expression value, separated by TAB.
 
 If you want to list all SGD pathways use:
 
