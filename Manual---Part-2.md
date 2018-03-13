@@ -60,7 +60,7 @@ Number of Thread  0
 ```
 [[https://github.com/lmigueel/PeNTIOS/blob/master/images/Figure_snoopy_config.png]]
 
-
+After all, click in Default view to show all nodes and select the glucose and glycerol options in right panel ( you can control the nodes in Edit Node List). Now the simulation can starts clicking in Start Simulation in green.
 
 ## 6. References
 
