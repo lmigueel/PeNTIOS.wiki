@@ -62,7 +62,7 @@ Number of Thread  0
 
 After all, click in Default view to show all nodes and select the glucose and glycerol options in right panel ( you can control the nodes in Edit Node List). Now the simulation can starts clicking in Start Simulation in green.
 
-The final file ready to be imported in Snoopy2 can be accessed in `PeNTIOS/article_example/out_superglu.sbml.spn`.
+The final file ready to be opened in Snoopy2 can be accessed in `PeNTIOS/article_example/out_superglu.sbml.spn`.
 
 ## 6. References
 
