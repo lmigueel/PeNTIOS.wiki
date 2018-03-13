@@ -62,6 +62,8 @@ Number of Thread  0
 
 After all, click in Default view to show all nodes and select the glucose and glycerol options in right panel ( you can control the nodes in Edit Node List). Now the simulation can starts clicking in Start Simulation in green.
 
+The final file ready to be imported in Snoopy2 can be accessed in `PeNTIOS/article_example/out_superglu.sbml.spn`.
+
 ## 6. References
 
 [1] Singh, S., Brocker, C., Koppaka, V., Ying, C., Jackson, B., Matsumoto, A., Vasiliou, V. (2013). Aldehyde Dehydrogenases in Cellular Responses toOxidative/electrophilic Stress. Free Radical Biology &amp; Medicine, 56, 89–101.
